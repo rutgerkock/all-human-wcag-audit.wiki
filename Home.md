@@ -21,3 +21,7 @@ Heading elements are not in a sequentially-descending order.
 - Gebruik de juiste titel elementen, voor grote titels h1 of h2.
 
 Met de handmatige test kom ik alleen langs de <a> elementen op de pagina en niet langs de titels of de lijst met informatie, wat het erg moeilijk maakt om de pagina te navigeren. Ik spring in grote stappen door de pagina en mis de belangrijke punten.
+
+
+**1.3.2**
+We hebben in het groepje onze bevindingen besproken, en zijn tot de conclusie gekomen dat veel websites niet voldoende aandacht besteden aan het toegankelijk maken van hun pagina's.
